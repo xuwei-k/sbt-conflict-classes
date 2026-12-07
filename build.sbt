@@ -1,4 +1,4 @@
-def sbt1 = "1.13.1"
+def sbt1 = "1.13.2"
 
 organization := "com.github.xuwei-k"
 
